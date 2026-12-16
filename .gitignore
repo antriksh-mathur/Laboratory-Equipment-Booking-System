@@ -1,0 +1,24 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python (for future implementation artefacts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node (if the implementation stack is selected later)
+node_modules/
+dist/
+build/
+
+# Generated local data and exports
+*.db
+*.sqlite
+*.sqlite3
+coverage/
